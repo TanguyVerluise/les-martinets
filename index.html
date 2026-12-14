@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Les Martinets</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Les Martinets, domaine familial au bord de la Loire à Cour-sur-Loire : le lieu, les trois bâtiments à restaurer, le calendrier.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 90%22%3E%3Cpath d=%22M4 22c18 2 34 9 47 21 4-6 10-10 17-10 4-16 13-28 26-33-6 11-9 24-9 37 9 5 18 13 31 23-12-3-22-4-30-2l8 26-14-22c-9 4-19 5-28 1C37 47 22 33 4 22z%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f2ede3,#16191c);
+--card:light-dark(#faf7f1,#1f2327);
+--ink:light-dark(#1d2125,#ece6da);
+--soft:light-dark(#5b5f63,#a9a49a);
+--line:light-dark(#d8d0c2,#33383d);
+--slate:light-dark(#2a2f34,#0f1214);
+--on:#efe9dd;
+--acc:light-dark(#6a5a9c,#b3a5e0);
+--title:"Marcellus",Georgia,"Times New Roman",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Jost",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--title);font-weight:400;line-height:1.08;margin:0;text-transform:uppercase}
+h1{font-size:clamp(44px,8vw,96px);letter-spacing:.02em}
+h2{font-size:clamp(30px,4vw,46px)}
+h3{font-size:clamp(22px,2.6vw,30px)}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(40px,7vw,96px)}
+.lab{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);font-weight:500}
+.rule{border-top:1px solid var(--line);margin-block:18px 28px}
+
+/* en-tête */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--title);font-size:18px;text-transform:uppercase;letter-spacing:.06em}
+.brand svg{width:30px;height:22px;fill:currentColor}
+nav{display:flex;gap:22px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-size:14px;text-transform:uppercase;letter-spacing:.05em;padding-block:8px}
+nav a:hover{color:var(--acc)}
+@media(max-width:760px){nav{display:none}}
+
+/* ouverture */
+.intro{text-align:center;padding-block:clamp(36px,6vw,72px) clamp(24px,4vw,40px)}
+.intro .lab{display:block;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:22px;font-size:14px;text-transform:uppercase;letter-spacing:.05em}
+.chips span+span::before{content:"■";font-size:7px;vertical-align:middle;margin-right:14px;color:var(--acc)}
+figure{margin:0;position:relative}
+.hero img{width:100%;height:clamp(300px,58vh,640px);object-fit:cover;object-position:50% 60%}
+.cap{position:absolute;left:max(5vw,16px);bottom:16px;background:var(--card);color:var(--ink);font-size:13px;padding:6px 12px;letter-spacing:.03em}
+
+/* accroche */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(24px,5vw,80px);align-items:start}
+.two p{font-size:17px}
+
+/* raisons */
+.raisons{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:clamp(36px,6vw,72px)}
+@media(min-width:900px){.raisons{grid-template-columns:150px repeat(5,minmax(0,1fr))}}
+.raisons .lab{padding:6px 16px 16px 0;color:var(--ink)}
+.raisons div.r{border-left:1px solid var(--line);padding:4px 16px 18px;display:flex;flex-direction:column;gap:28px}
+@media(max-width:899px){.raisons div.r{border-left:0;border-top:1px solid var(--line);flex-direction:row;gap:18px;padding:14px 0}}
+.raisons b{font-family:var(--title);font-weight:400;font-size:34px;line-height:1;color:var(--acc);flex:none;width:28px}
+
+/* récit */
+.recit{background:var(--slate);color:var(--on)}
+.recit .two{align-items:center}
+.paper{background:#f6f1e7;color:#1d2125;padding:clamp(28px,4vw,56px)}
+.paper .lab{color:#6b6458;text-align:center;display:block;margin-bottom:22px}
+.paper p{font-size:16.5px}
+.paper p:first-of-type::first-letter{float:left;font-family:var(--title);font-size:76px;line-height:.82;margin:6px 12px 0 0;color:#1d2125}
+.paper svg{display:block;margin:18px auto 0;width:44px;height:32px;fill:#1d2125}
+.recit figure img{width:100%;border:10px solid #f6f1e7}
+.recit figcaption{font-size:13px;margin-top:10px;color:#c9c2b4}
+
+/* fiche */
+.fiche{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:30px 40px}
+.fiche h4{margin:0 0 6px;font-size:14px;text-transform:uppercase;letter-spacing:.06em;font-weight:500}
+.fiche p{margin:0;color:var(--soft);font-size:15.5px}
+.fiche svg{width:26px;height:26px;stroke:var(--acc);fill:none;stroke-width:1.4;margin-bottom:10px}
+
+/* cartes bâtiments */
+.cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:22px}
+.carte{text-decoration:none;display:flex;flex-direction:column;gap:14px}
+.carte img{aspect-ratio:4/3;width:100%;object-fit:cover}
+.carte .t{display:flex;gap:14px;align-items:baseline}
+.carte .t b{font-family:var(--title);font-weight:400;font-size:22px;color:var(--acc)}
+.carte p{margin:0;color:var(--soft);font-size:15px}
+.carte:hover h3{color:var(--acc)}
+
+/* détails */
+.bat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.bat .media{display:grid;gap:12px}
+.bat .media img{width:100%;cursor:zoom-in;background:var(--card)}
+.bat .media .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bat .media .pair img{aspect-ratio:1;object-fit:cover}
+.bat figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+.blocs{display:grid;gap:22px}
+.blocs h4{margin:0 0 6px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--acc)}
+.blocs ul{margin:0;padding-left:1.1em}
+.blocs li{margin-bottom:4px}
+.blocs p{margin:0}
+.chiffre{display:flex;gap:18px;flex-wrap:wrap;border-block:1px solid var(--line);padding-block:16px}
+.chiffre div{flex:1 1 140px}
+.chiffre strong{display:block;font-family:var(--title);font-weight:400;font-size:30px;line-height:1.1}
+.chiffre span{font-size:13px;color:var(--soft)}
+.focus{background:var(--card)}
+
+/* galerie */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(78vw,420px);scroll-snap-align:start}
+.gal img,.gal video{width:100%;aspect-ratio:4/5;object-fit:cover}
+.gal figcaption{margin-top:10px}
+.gal .h{font-family:var(--title);font-size:22px;display:block}
+.gal .d{font-size:14px;color:var(--soft)}
+.gal .nuit{aspect-ratio:4/5;background:var(--slate);color:var(--on);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;padding:30px;text-align:center}
+.gal .nuit svg{width:120px;height:90px;fill:var(--on)}
+.gal .nuit p{margin:0;font-size:15px;max-width:30ch}
+.galnav{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}
+button{font:inherit;cursor:pointer}
+.galnav button{width:44px;height:44px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:18px}
+.galnav button:hover{border-color:var(--ink)}
+
+/* frise */
+.frise{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:22px}
+.etape h3{font-size:22px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.etape h3 i{width:12px;height:12px;border-radius:50%;border:2px solid var(--acc);display:inline-block}
+.etape.fait h3 i{background:var(--acc)}
+.etape.cours h3 i{background:linear-gradient(90deg,var(--acc) 50%,transparent 50%)}
+.etape ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.etape li{padding:0 0 14px 18px;position:relative}
+.etape li small{display:block;color:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+
+/* travailler */
+.metiers{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.metiers li{border:1px solid var(--line);padding:6px 14px;font-size:15px}
+
+/* contact */
+.contact{background:var(--slate);color:var(--on);text-align:center}
+.contact h2{margin-bottom:18px}
+.contact p{max-width:56ch;margin-inline:auto}
+.contact .mail{font-size:20px;margin-top:10px;user-select:all}
+footer{text-align:center;font-size:13px;color:var(--soft);padding:28px 16px}
+
+/* barre fixe */
+.barre{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;z-index:30;width:min(1100px,calc(100% - 24px));background:var(--card);border:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:10px 12px;box-shadow:0 6px 24px rgb(0 0 0 / .12)}
+.barre img{width:58px;height:40px;object-fit:cover;flex:none}
+.barre .n{font-family:var(--title);text-transform:uppercase;font-size:16px;letter-spacing:.04em}
+.barre .m{font-size:13px;color:var(--soft)}
+.barre .btns{margin-left:auto;display:flex;gap:8px;flex:none}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border:1px solid var(--ink)}
+.btn.plein{background:var(--ink);color:var(--bg)}
+@media(max-width:640px){.barre .info,.barre img{display:none}.barre .btns{margin:0;width:100%}.barre .btn{flex:1;justify-content:center;padding:0 8px;white-space:nowrap;letter-spacing:.02em;font-size:12px}}
+
+/* visionneuse */
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgb(10 12 14 / .88)}
+dialog img{max-width:96vw;max-height:88vh;object-fit:contain;background:#fff}
+dialog button{position:fixed;top:12px;right:12px;width:44px;height:44px;border:0;background:#f6f1e7;color:#1d2125;font-size:22px}
+dialog p{color:#efe9dd;font-size:14px;margin:8px 0 0;text-align:center}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="martinet" viewBox="0 0 120 90"><path d="M4 22c18 2 34 9 47 21 4-6 10-10 17-10 4-16 13-28 26-33-6 11-9 24-9 37 9 5 18 13 31 23-12-3-22-4-30-2l8 26-14-22c-9 4-19 5-28 1C37 47 22 33 4 22z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#haut"><svg><use href="#martinet"/></svg>Les Martinets</a>
+    <nav aria-label="Sections">
+      <a href="#lieu">Le lieu</a>
+      <a href="#batiments">Les bâtiments</a>
+      <a href="#images">En images</a>
+      <a href="#calendrier">Calendrier</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="haut">
+  <section class="intro wrap">
+    <span class="lab">Cour-sur-Loire&nbsp;· Loir-et-Cher</span>
+    <h1>Les Martinets</h1>
+    <div class="chips"><span>3&nbsp;bâtiments</span><span>Bord de Loire</span><span>Site patrimonial remarquable</span></div>
+  </section>
+
+  <figure class="hero">
+    <img src="img/hero.jpg" alt="La Loire vue depuis la terrasse, au-dessus du jardin et des lucarnes d'ardoise" fetchpriority="high">
+    <figcaption class="cap">19&nbsp;h&nbsp;06, avril&nbsp;: la Loire depuis la terrasse</figcaption>
+  </figure>
+
+  <section class="band wrap" id="lieu">
+    <div class="two">
+      <h2>Au bord de la Loire, une maison de famille qui s'ouvre</h2>
+      <div>
+        <p>Le Vivier, que la famille appelle Les Martinets, est un domaine posé sur le quai de la Loire, à Cour-sur-Loire, entre Blois et Mer. Une maison de maître mansardée, une aile, une ancienne vinaigrerie des XVII<sup>e</sup> et XVIII<sup>e</sup>&nbsp;siècles, un parc, un verger et des caves.</p>
+        <p>La famille le restaure pour le garder, l'habiter et l'ouvrir&nbsp;: l'aile d'abord, pour accueillir des hôtes. Nous cherchons les artisans et partenaires qui feront ce chantier avec nous.</p>
+      </div>
+    </div>
+
+    <div class="raisons">
+      <span class="lab">5&nbsp;bonnes raisons d'y travailler</span>
+      <div class="r"><b>1</b><span>La Loire au pied du mur, et un site qu'on a envie de photographier</span></div>
+      <div class="r"><b>2</b><span>Une charpente en chêne cintrée remarquable, sous un toit des XVII<sup>e</sup> et XVIII<sup>e</sup>&nbsp;siècles</span></div>
+      <div class="r"><b>3</b><span>Tuffeau, ardoise, chaux et sable de Loire&nbsp;: les matériaux du Val de Loire</span></div>
+      <div class="r"><b>4</b><span>Des études déjà faites&nbsp;: diagnostic, plans, notice réglementaire</span></div>
+      <div class="r"><b>5</b><span>Un interlocuteur unique et des arbitrages rapides</span></div>
+    </div>
+  </section>
+
+  <section class="recit band">
+    <div class="wrap two">
+      <div class="paper">
+        <span class="lab">Le récit</span>
+        <p>Les soirs d'été, depuis la terrasse face à la Loire, on assiste au ballet des martinets. Ils filent au ras de l'eau, remontent, et entrent à toute vitesse dans le mur en tuffeau où ils nichent. C'est d'eux que la maison tient son nom de famille.</p>
+        <p>La Grand'Maison, ses lucarnes et son grand escalier sur le jardin figurent déjà sur une carte postale ancienne. Le domaine a été partagé entre deux branches de la famille il y a plus de quarante ans&nbsp;; il se réunit aujourd'hui.</p>
+        <p>Notre parti&nbsp;: restaurer plutôt que transformer. Garder la Grand'Maison pour la famille. Ouvrir l'aile à des hôtes, pour des séjours au calme autour d'espaces partagés. Faire, à terme, de la vinaigrerie un lieu pour recevoir.</p>
+        <svg aria-hidden="true"><use href="#martinet"/></svg>
+      </div>
+      <figure>
+        <img src="img/carte-postale.jpg" alt="Carte postale ancienne titrée « Le Vivier, la Grand'Maison », avec un timbre à 5 centimes" data-zoom>
+        <figcaption>Carte postale ancienne&nbsp;: «&nbsp;Le Vivier, la Grand'Maison&nbsp;»</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band wrap">
+    <h2>Fiche du domaine</h2>
+    <div class="rule"></div>
+    <div class="fiche">
+      <div><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><h4>Situation</h4><p>Quai de la Loire, 41500&nbsp;Cour-sur-Loire, entre Blois et Mer.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12M9 21v-6h6v6"/></svg><h4>Bâtiments</h4><p>La Grand'Maison, une aile sur deux niveaux, une ancienne vinaigrerie.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M12 22V12M12 12c-4 0-7-3-7-7 4 0 7 3 7 7zm0 0c4 0 7-3 7-7-4 0-7 3-7 7z"/></svg><h4>Extérieurs</h4><p>Parc, verger, jardins clos, terrasse sur la Loire, caves.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg><h4>Protections</h4><p>Site patrimonial remarquable&nbsp;: avis de l'architecte des Bâtiments de France sur tout travail extérieur.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M2 15c3 0 3-2 5-2s2 2 5 2 3-2 5-2 2 2 5 2M2 20c3 0 3-2 5-2s2 2 5 2 3-2 5-2 2 2 5 2M12 3v7"/></svg><h4>Zone inondable</h4><p>L'aile est en zone d'aléa très fort du PPRI de la Loire amont, révisé en mars 2026. La vinaigrerie est hors zone.</p></div>
+      <div><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><h4>Visite</h4><p>Sur rendez-vous, avec Cyril Verluise.</p></div>
+    </div>
+  </section>
+
+  <section class="band wrap" id="batiments">
+    <h2>Trois bâtiments, trois chantiers</h2>
+    <div class="rule"></div>
+    <div class="cartes">
+      <a class="carte" href="#aile"><img src="img/lucarnes.jpg" alt="Façade en tuffeau à lucarnes, côté jardin" loading="lazy"><div class="t"><b>01.</b><h3>L'aile</h3></div><p>Le chantier n°&nbsp;1&nbsp;: une aile inoccupée à reprendre de fond en comble pour accueillir des hôtes.</p></a>
+      <a class="carte" href="#vinaigrerie"><img src="img/charpente.jpg" alt="Charpente en chêne vue d'en dessous" loading="lazy"><div class="t"><b>02.</b><h3>La vinaigrerie</h3></div><p>Un bâtiment des XVII<sup>e</sup> et XVIII<sup>e</sup>&nbsp;siècles à mettre hors d'eau, puis à réveiller.</p></a>
+      <a class="carte" href="#grandmaison"><img src="img/grandmaison.jpg" alt="Dessin de la Grand'Maison, façade mansardée et escalier sur le jardin" loading="lazy"><div class="t"><b>03.</b><h3>La Grand'Maison</h3></div><p>La maison de famille&nbsp;: une façade sur Loire et des volets à sauver.</p></a>
+    </div>
+  </section>
+
+  <section class="band focus" id="aile">
+    <div class="wrap">
+      <span class="lab">01.&nbsp;Chantier prioritaire</span>
+      <h2 style="margin-top:8px">L'aile</h2>
+      <div class="rule"></div>
+      <div class="bat">
+        <div class="media">
+          <figure><img src="img/plan-aile.jpg" alt="Plans de l'étage et du rez-de-cour de l'aile, avec cotes et distribution envisagée" data-zoom loading="lazy"><figcaption>Étude de distribution de 2025 sur le relevé existant. Cliquer pour agrandir.</figcaption></figure>
+          <div class="chiffre">
+            <div><strong>21,5&nbsp;m</strong><span>de long, sur deux niveaux</span></div>
+            <div><strong>118 à 137&nbsp;m²</strong><span>selon le relevé de 1983 ou le programme de 2025&nbsp;: les relevés trancheront</span></div>
+            <div><strong>300 à 320&nbsp;k€&nbsp;HT</strong><span>enveloppe de travaux</span></div>
+          </div>
+        </div>
+        <div class="blocs">
+          <div><h4>État actuel</h4><p>Inoccupée. Le diagnostic visuel de juillet 2025 relève un escalier en cours d'effondrement, un plancher à restructurer, des poutres de rive à remplacer, une cheminée et son conduit effondrés, un balcon extérieur très dégradé et une charpente mansardée à revoir. Les fondations sont saines.</p></div>
+          <div><h4>Ce que nous voulons en faire</h4><p>Un lieu d'accueil pour des séjours au calme&nbsp;: deux suites et une chambre, autour d'un salon, d'une salle à manger et d'une cuisine partagés. Programme d'étude de 2025, à reprendre avec l'architecte.</p></div>
+          <div><h4>Déjà fait</h4><ul><li>Visite avec un architecte, janvier 2025</li><li>Diagnostic visuel, CCTP et plans, juillet 2025</li><li>Notice réglementaire (PLUi, PPRI)</li><li>Devis d'entreprise générale, septembre 2025, à actualiser</li><li>Diagnostic structure chiffré par un ingénieur spécialisé dans le bâti ancien</li></ul></div>
+          <div><h4>Contraintes à connaître</h4><ul><li>Aléa très fort, 2&nbsp;m de submersion&nbsp;: réseaux au-dessus de 1,20&nbsp;m, clapets anti-retour, pièces de nuit et capacité d'accueil très encadrées</li><li>Avis de l'architecte des Bâtiments de France, notamment sur les fenêtres</li><li>Façades sur cour et jardin soumises à l'accord du voisin</li><li>Hors devis à ce jour&nbsp;: balcon, toiture, raccordements</li></ul></div>
+          <div><h4>À travailler ensemble</h4><p>Nombre d'unités, chauffage mutualisé ou non avec la maison, assainissement, linge et buanderie, stationnement des voitures et des vélos.</p></div>
+          <div><h4>Architecte</h4><p>Charlotte Linder, architecte HMONP, passée par une agence spécialisée dans le patrimoine.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wrap" id="vinaigrerie">
+    <span class="lab">02.</span>
+    <h2 style="margin-top:8px">La vinaigrerie</h2>
+    <div class="rule"></div>
+    <div class="bat">
+      <div class="media">
+        <img src="img/combles.jpg" alt="Grand volume sous charpente, éclairé par une fenêtre" data-zoom loading="lazy">
+        <div class="pair"><img src="img/charpente.jpg" alt="Assemblages d'une charpente en chêne" data-zoom loading="lazy"><img src="img/toits.jpg" alt="Toits d'ardoise du domaine face à la Loire" data-zoom loading="lazy"></div>
+      </div>
+      <div class="blocs">
+        <div><h4>Le bâtiment</h4><p>Une ancienne vinaigrerie des XVII<sup>e</sup> et XVIII<sup>e</sup>&nbsp;siècles, à l'angle du quai de la Loire et de la rue de Verdun. Charpente en chêne cintrée remarquable, façades en moellons, corniche et lucarnes en tuffeau, couverture en ardoise. Un grand volume de 5,20&nbsp;m sous plafond au rez-de-chaussée, un étage sous charpente. Hors zone inondable.</p></div>
+        <div><h4>État actuel</h4><p>Une infiltration, venue des chéneaux de la façade arrière, a percé le plancher de l'étage. Arases et sablières dégradées en tête de murs, escalier dangereux, corniche fissurée au-dessus de la rue. Aucun réseau&nbsp;: ni eau, ni électricité, ni assainissement. Les deux moitiés du bâtiment sont en cours de réunion.</p></div>
+        <div><h4>Court terme</h4><ul><li>Mise hors d'eau&nbsp;: chéneau arrière, étaiement du plancher percé, purge de la corniche</li><li>Diagnostic de la charpente et de la structure</li></ul></div>
+        <div><h4>À terme</h4><p>Un lieu pour recevoir, dans le respect des prescriptions du site patrimonial&nbsp;: menuiseries bois à l'identique, tuffeau, zinc, chaux.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band focus" id="grandmaison">
+    <div class="wrap">
+      <span class="lab">03.</span>
+      <h2 style="margin-top:8px">La Grand'Maison</h2>
+      <div class="rule"></div>
+      <div class="bat">
+        <div class="media"><img src="img/grandmaison.jpg" alt="Dessin au trait de la Grand'Maison" data-zoom loading="lazy"></div>
+        <div class="blocs">
+          <div><h4>La maison</h4><p>Le corps principal du domaine, mansardé, ouvert sur la Loire au nord et sur le jardin de l'autre côté. Il reste la maison de la famille. Il est en copropriété avec un voisin&nbsp;: les travaux de façade se concertent.</p></div>
+          <div><h4>Travaux à prévoir</h4><ul><li>Façade nord sur la Loire et ses volets, pour arrêter la dégradation du grand salon</li><li>Un plafond abîmé au premier étage</li><li>Chapeaux de murs d'enceinte et petits travaux d'entretien du domaine</li></ul></div>
+          <div class="chiffre"><div><strong>Environ 40&nbsp;k€&nbsp;HT</strong><span>enveloppe pour la façade sur Loire</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wrap" id="images">
+    <h2>Une journée aux Martinets</h2>
+    <div class="rule"></div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Galerie de photos, défilement horizontal">
+      <figure><video src="img/brume.mp4" poster="img/brume.jpg" autoplay muted loop playsinline preload="none" aria-label="La brume sur la Loire au lever du jour"></video><figcaption><span class="h">8&nbsp;h&nbsp;41</span><span class="d">Octobre&nbsp;: la brume se lève sur la Loire</span></figcaption></figure>
+      <figure><img src="img/terrasse.jpg" alt="Terrasse pavée au-dessus de la Loire, ciel nuageux" data-zoom loading="lazy"><figcaption><span class="h">8&nbsp;h&nbsp;45</span><span class="d">Octobre&nbsp;: la terrasse au-dessus du fleuve</span></figcaption></figure>
+      <figure><img src="img/petitdej.jpg" alt="Petit-déjeuner sur une table de jardin, soleil levant sur la Loire" data-zoom loading="lazy"><figcaption><span class="h">8&nbsp;h&nbsp;53</span><span class="d">Octobre&nbsp;: le petit-déjeuner face au soleil levant</span></figcaption></figure>
+      <figure><img src="img/lucarnes.jpg" alt="Façade à lucarnes et jardin" data-zoom loading="lazy"><figcaption><span class="h">15&nbsp;h&nbsp;03</span><span class="d">Octobre&nbsp;: côté jardin</span></figcaption></figure>
+      <figure><img src="img/cour.jpg" alt="Rayons de soleil dans une cour entre deux façades" data-zoom loading="lazy"><figcaption><span class="h">16&nbsp;h&nbsp;27</span><span class="d">Octobre&nbsp;: la lumière dans la cour</span></figcaption></figure>
+      <figure><img src="img/jardin.jpg" alt="Jardin clos, glycine et rosiers, la Loire au fond" data-zoom loading="lazy"><figcaption><span class="h">18&nbsp;h&nbsp;06</span><span class="d">Mai&nbsp;: la glycine sur le mur du jardin</span></figcaption></figure>
+      <figure><img src="img/chemin.jpg" alt="Chemin herbeux au soleil couchant" data-zoom loading="lazy"><figcaption><span class="h">20&nbsp;h&nbsp;20</span><span class="d">Août&nbsp;: le chemin au couchant</span></figcaption></figure>
+      <figure><div class="nuit"><svg aria-hidden="true"><use href="#martinet"/></svg><p>En fin de journée, l'été&nbsp;: le ballet des martinets, qui entrent à toute vitesse dans le mur en tuffeau.</p></div><figcaption><span class="h">Le soir</span><span class="d">Juin à août</span></figcaption></figure>
+    </div>
+    <div class="galnav"><button type="button" id="prev" aria-label="Photo précédente">←</button><button type="button" id="next" aria-label="Photo suivante">→</button></div>
+  </section>
+
+  <section class="band focus" id="calendrier">
+    <div class="wrap">
+      <h2>Où en est le projet</h2>
+      <div class="rule"></div>
+      <div class="frise">
+        <div class="etape fait"><h3><i></i>Fait</h3><ol>
+          <li><small>Janvier 2025</small>Visite avec un architecte, priorités de travaux</li>
+          <li><small>Juillet 2025</small>Diagnostic, CCTP, plans et notice réglementaire de l'aile</li>
+          <li><small>Octobre 2026</small>Expertise de la vinaigrerie</li>
+          <li><small>Décembre 2026</small>Architecte choisie pour le projet</li>
+        </ol></div>
+        <div class="etape cours"><h3><i></i>En cours</h3><ol>
+          <li><small>Aile</small>Lancement de la mission d'architecte</li>
+          <li><small>Vinaigrerie</small>Réunion des deux moitiés du bâtiment</li>
+        </ol></div>
+        <div class="etape"><h3><i></i>À venir</h3><ol>
+          <li><small>Vinaigrerie</small>Mise hors d'eau et examen de la charpente</li>
+          <li><small>Aile</small>Diagnostic structure par l'ingénieur, avant tout chiffrage</li>
+          <li><small>Environ 4&nbsp;semaines</small>Réunion de cadrage, relevés, esquisse et avant-projet</li>
+          <li><small>Puis</small>Dossier d'autorisation d'urbanisme et avis de l'ABF</li>
+          <li><small>Environ 5&nbsp;semaines</small>Dossier de consultation des entreprises</li>
+          <li><small>Consultation</small>Trois offres complètes, entreprises locales de préférence</li>
+          <li><small>Environ 10&nbsp;mois</small>Chantier de l'aile, démarrage visé en septembre</li>
+        </ol></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wrap">
+    <div class="two">
+      <div>
+        <h2>Travailler avec nous</h2>
+        <p style="margin-top:18px">Nous cherchons des artisans qui aiment le bâti ancien, de préférence installés dans le Loir-et-Cher ou le Val de Loire.</p>
+        <ul class="metiers">
+          <li>Bureau d'études structure</li><li>Charpentier</li><li>Couvreur-zingueur</li><li>Maçon tuffeau et chaux</li><li>Menuisier bois</li><li>Plombier</li><li>Électricien</li><li>Chauffagiste</li>
+        </ul>
+      </div>
+      <div class="blocs">
+        <div><h4>Notre méthode</h4><p>Un interlocuteur unique côté famille, qui transmet les arbitrages. L'architecte conseille, la famille décide, vite. Réunions de chantier possibles le samedi.</p></div>
+        <div><h4>Documents disponibles sur demande</h4><ul><li>Plans et relevés existants</li><li>Diagnostic visuel et CCTP de l'aile (2025)</li><li>Notice réglementaire (PLUi, PPRI)</li><li>Expertise de la vinaigrerie (état du bâtiment)</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact band" id="contact">
+    <div class="wrap">
+      <h2>Venir voir</h2>
+      <p>Le plus simple est de venir sur place. Écrivez à Cyril Verluise, qui coordonne le projet pour la famille&nbsp;: il vous propose une date de visite.</p>
+      <p class="mail">cyril.verluise@gmail.com</p>
+    </div>
+  </section>
+</main>
+
+<footer>Les Martinets&nbsp;· Cour-sur-Loire&nbsp;· Mise à jour le 14&nbsp;décembre 2026</footer>
+
+<div class="barre" role="region" aria-label="Contact">
+  <img src="img/hero.jpg" alt="">
+  <div class="info"><div class="n">Les Martinets</div><div class="m">3&nbsp;bâtiments&nbsp;· Cour-sur-Loire, Loir-et-Cher</div></div>
+  <div class="btns">
+    <a class="btn" href="#contact">Planifier une visite</a>
+    <a class="btn plein" href="mailto:cyril.verluise@gmail.com?subject=Les%20Martinets%20%3A%20visite">Écrire à Cyril</a>
+  </div>
+</div>
+
+<dialog id="zoom"><button type="button" id="close" aria-label="Fermer">×</button><img id="zimg" alt=""><p id="zcap"></p></dialog>
+
+<script>
+{
+  const d=document.getElementById('zoom'),zi=document.getElementById('zimg'),zc=document.getElementById('zcap');
+  document.addEventListener('click',e=>{
+    const t=e.target.closest('img[data-zoom]');
+    if(!t)return;
+    zi.src=t.src;zi.alt=t.alt;zc.textContent=t.alt;
+    try{d.showModal()}catch(_){}
+  });
+  document.getElementById('close').addEventListener('click',()=>d.close());
+  d.addEventListener('click',e=>{if(e.target===d)d.close()});
+  const g=document.getElementById('gal');
+  const step=dir=>{const f=g.querySelector('figure');const w=f?f.getBoundingClientRect().width+16:300;g.scrollBy({left:dir*w,behavior:'smooth'})};
+  document.getElementById('prev').addEventListener('click',()=>step(-1));
+  document.getElementById('next').addEventListener('click',()=>step(1));
+  g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+  const v=g.querySelector('video');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}
+  else{const io=new IntersectionObserver(es=>{for(const x of es){if(x.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}});io.observe(v)}
+}
+</script>
+</body>
+</html>
