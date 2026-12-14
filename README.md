@@ -2,7 +2,7 @@
 
 Page de présentation du domaine pour les architectes et les artisans : le lieu, les trois bâtiments (l'aile, la vinaigrerie, la Grand'Maison), le calendrier et le contact.
 
-Un seul fichier HTML, sans outil de construction : `index.html` contient le texte, la mise en page (CSS) et un petit script (galerie, agrandissement des images). Les photos sont dans `img/`.
+Un seul fichier HTML, sans outil de construction : `index.html` contient le texte, la mise en page (CSS) et un petit script (agrandissement des images). Les photos sont dans `img/`.
 
 ## Modifier la page
 

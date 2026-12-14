@@ -112,20 +112,10 @@ figure{margin:0;position:relative}
 .chiffre span{font-size:13px;color:var(--soft)}
 .focus{background:var(--card)}
 
-/* galerie */
-.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
-.gal figure{flex:0 0 min(78vw,420px);scroll-snap-align:start}
-.gal img,.gal video{width:100%;aspect-ratio:4/5;object-fit:cover}
-.gal figcaption{margin-top:10px}
-.gal .h{font-family:var(--title);font-size:22px;display:block}
-.gal .d{font-size:14px;color:var(--soft)}
-.gal .nuit{aspect-ratio:4/5;background:var(--slate);color:var(--on);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;padding:30px;text-align:center}
-.gal .nuit svg{width:120px;height:90px;fill:var(--on)}
-.gal .nuit p{margin:0;font-size:15px;max-width:30ch}
-.galnav{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}
-button{font:inherit;cursor:pointer}
-.galnav button{width:44px;height:44px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:18px}
-.galnav button:hover{border-color:var(--ink)}
+/* vidéo */
+.film{margin:0}
+.film video{display:block;width:100%;aspect-ratio:16/9;background:var(--slate)}
+.film figcaption{margin-top:10px;font-size:14px;color:var(--soft)}
 
 /* frise */
 .frise{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:22px}
@@ -180,7 +170,7 @@ dialog p{color:#efe9dd;font-size:14px;margin:8px 0 0;text-align:center}
     <nav aria-label="Sections">
       <a href="#lieu">Le lieu</a>
       <a href="#batiments">Les bâtiments</a>
-      <a href="#images">En images</a>
+      <a href="#video">En vidéo</a>
       <a href="#calendrier">Calendrier</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -317,20 +307,10 @@ dialog p{color:#efe9dd;font-size:14px;margin:8px 0 0;text-align:center}
     </div>
   </section>
 
-  <section class="band wrap" id="images">
-    <h2>Une journée aux Martinets</h2>
+  <section class="band wrap" id="video">
+    <h2>Le domaine en vidéo</h2>
     <div class="rule"></div>
-    <div class="gal" id="gal" tabindex="0" aria-label="Galerie de photos, défilement horizontal">
-      <figure><video src="img/brume.mp4" poster="img/brume.jpg" autoplay muted loop playsinline preload="none" aria-label="La brume sur la Loire au lever du jour"></video><figcaption><span class="h">8&nbsp;h&nbsp;41</span><span class="d">Octobre&nbsp;: la brume se lève sur la Loire</span></figcaption></figure>
-      <figure><img src="img/terrasse.jpg" alt="Terrasse pavée au-dessus de la Loire, ciel nuageux" data-zoom loading="lazy"><figcaption><span class="h">8&nbsp;h&nbsp;45</span><span class="d">Octobre&nbsp;: la terrasse au-dessus du fleuve</span></figcaption></figure>
-      <figure><img src="img/petitdej.jpg" alt="Petit-déjeuner sur une table de jardin, soleil levant sur la Loire" data-zoom loading="lazy"><figcaption><span class="h">8&nbsp;h&nbsp;53</span><span class="d">Octobre&nbsp;: le petit-déjeuner face au soleil levant</span></figcaption></figure>
-      <figure><img src="img/lucarnes.jpg" alt="Façade à lucarnes et jardin" data-zoom loading="lazy"><figcaption><span class="h">15&nbsp;h&nbsp;03</span><span class="d">Octobre&nbsp;: côté jardin</span></figcaption></figure>
-      <figure><img src="img/cour.jpg" alt="Rayons de soleil dans une cour entre deux façades" data-zoom loading="lazy"><figcaption><span class="h">16&nbsp;h&nbsp;27</span><span class="d">Octobre&nbsp;: la lumière dans la cour</span></figcaption></figure>
-      <figure><img src="img/jardin.jpg" alt="Jardin clos, glycine et rosiers, la Loire au fond" data-zoom loading="lazy"><figcaption><span class="h">18&nbsp;h&nbsp;06</span><span class="d">Mai&nbsp;: la glycine sur le mur du jardin</span></figcaption></figure>
-      <figure><img src="img/chemin.jpg" alt="Chemin herbeux au soleil couchant" data-zoom loading="lazy"><figcaption><span class="h">20&nbsp;h&nbsp;20</span><span class="d">Août&nbsp;: le chemin au couchant</span></figcaption></figure>
-      <figure><div class="nuit"><svg aria-hidden="true"><use href="#martinet"/></svg><p>En fin de journée, l'été&nbsp;: le ballet des martinets, qui entrent à toute vitesse dans le mur en tuffeau.</p></div><figcaption><span class="h">Le soir</span><span class="d">Juin à août</span></figcaption></figure>
-    </div>
-    <div class="galnav"><button type="button" id="prev" aria-label="Photo précédente">←</button><button type="button" id="next" aria-label="Photo suivante">→</button></div>
+    <figure class="film"><video src="img/martinets.mp4" poster="img/martinets.jpg" controls playsinline preload="none" aria-label="Film de trente secondes&nbsp;: le lever du jour sur la terrasse, puis le domaine et la Loire vus du ciel"></video><figcaption>30&nbsp;secondes, avec le son&nbsp;: le lever du jour sur la terrasse, puis le domaine et la Loire vus du ciel.</figcaption></figure>
   </section>
 
   <section class="band focus" id="calendrier">
@@ -410,14 +390,6 @@ dialog p{color:#efe9dd;font-size:14px;margin:8px 0 0;text-align:center}
   });
   document.getElementById('close').addEventListener('click',()=>d.close());
   d.addEventListener('click',e=>{if(e.target===d)d.close()});
-  const g=document.getElementById('gal');
-  const step=dir=>{const f=g.querySelector('figure');const w=f?f.getBoundingClientRect().width+16:300;g.scrollBy({left:dir*w,behavior:'smooth'})};
-  document.getElementById('prev').addEventListener('click',()=>step(-1));
-  document.getElementById('next').addEventListener('click',()=>step(1));
-  g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
-  const v=g.querySelector('video');
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}
-  else{const io=new IntersectionObserver(es=>{for(const x of es){if(x.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}});io.observe(v)}
 }
 </script>
 </body>
